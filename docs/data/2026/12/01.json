@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 09:06",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "global",
+      "key": "BOJ|暗示12月加息|1.5%",
+      "title": "日本央行行长植田和男称将在包括下次会议在内的每次政策会议上做出适当决定",
+      "time": "2026-11-30 22:00",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/us/boj-will-make-appropriate-rate-decision-including-next-meeting-ueda-says-2026-11-30/",
+      "facts": "植田和男在名古屋演讲中表示，日本央行将彻底分析经济活动、价格及金融状况，并在包括下次会议在内的每次政策会议上做出适当决定。市场解读为强化12月加息至1.5%的预期。10年期日债收益率上升，日元走强。",
+      "why": "消除市场对因股市波动而推迟加息的疑虑，巩固12月加息路径。",
+      "assets": [{"name": "日元", "dir": "利多"}, {"name": "日债", "dir": "利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "cn",
+      "key": "央行|下调同业存款利率|1.25%",
+      "title": "部分大型银行将下调同业活期存款利率至1.25%",
+      "time": "2026-11-30 21:45",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/chinese-banks-cut-rate-interbank-demand-deposits-sources-say-2026-11-30/",
+      "facts": "知情人士称，部分大型银行将把同业活期存款基准利率从1.4%下调至1.25%，自12月1日起生效。此举将利率与隔夜逆回购利率挂钩。央行未立即回应。",
+      "why": "缓解银行负债成本压力，为贷款利率下行留空间。",
+      "assets": [{"name": "银行股", "dir": "利多"}, {"name": "贷款利率", "dir": "利多"}],
+      "confidence": "未经官方证实",
+      "progress": null
+    },
+    {
+      "cat": "cn",
+      "key": "央行|开展隔夜逆回购|10835亿元",
+      "title": "央行开展10835亿元隔夜逆回购操作实现净投放2895亿元",
+      "time": "2026-11-30 09:55",
+      "source": "中国人民银行",
+      "url": "https://www.pbc.gov.cn/en/3688110/3688181/2026113010211015281/index.html",
+      "facts": "人民银行以固定利率、数量招标方式开展10835亿元隔夜逆回购操作，全额满足一级交易商需求。当日有7940亿元到期，净投放2895亿元。",
+      "why": "哨护月末流动性，缓解跨月资金面压力。",
+      "assets": [{"name": "短期利率", "dir": "利多"}, {"name": "银行间流动性", "dir": "利多"}],
+      "confidence": "官方确认",
+      "progress": "进展 · 承接 2026-11-28（原值 7940亿元 → 现值 10835亿元）"
+    }
+  ]
+}
