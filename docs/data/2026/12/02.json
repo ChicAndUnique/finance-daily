@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02 09:15",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "global",
+      "key": "欧盟|公布11月通胀|3.7%",
+      "title": "欧元区11月通胀率降至3.7%低于预期",
+      "time": "2026-12-01 18:00",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "facts": "欧元区11月调和CPI同比3.7%，低于10月的4.0%和预期的3.9%。核心通胀降至2.4%。能源通胀放缓至18.1%。",
+      "why": "低于预期的通胀数据减轻了二次效应担忧，但仍远高于2%目标，不改变12月加息预期。",
+      "assets": [{"name":"欧元","dir":"利空"},{"name":"欧债","dir":"利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "global",
+      "key": "美国|公布ISM制造业PMI|55.4",
+      "title": "美国11月ISM制造业PMI为55.4高于预期",
+      "time": "2026-12-01 23:00",
+      "source": "ISM",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+      "facts": "11月制造业PMI为55.4，连续第11个月扩张，略低于10月的55.5但高于预期55。新订单指数升至56.9，就业指数升至54.2。",
+      "why": "强于预期的制造业数据支持经济增长韧性，推高美债收益率并强化美联储加息预期。",
+      "assets": [{"name":"美债","dir":"利空"},{"name":"美元","dir":"利多"},{"name":"美股","dir":"中性"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "global",
+      "key": "美国|公布职位空缺|773.9万",
+      "title": "美国10月职位空缺升至773.9万高于预期",
+      "time": "2026-12-01 23:00",
+      "source": "BLS",
+      "url": "https://www.bls.gov/news.release/jolts.toc.htm",
+      "facts": "10月职位空缺为773.9万，较7月增加21.4万，高于预期约746万。招聘和离职基本持平。",
+      "why": "职位空缺超预期显示劳动力市场仍紧，与ISM数据共同推动收益率上升。",
+      "assets": [{"name":"美债","dir":"利空"},{"name":"美元","dir":"利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "发改委|发布生物制造规划|-",
+      "title": "中国发布生物制造“十五五”规划目标产值翻番",
+      "time": "2026-12-01 09:00",
+      "source": "工信部等",
+      "url": "http://english.scio.gov.cn/pressroom/2026-12/01/content_118795766.html",
+      "facts": "工信部等四部门发布生物制造产业发展“十五五”规划，目标到2030年产值较2025年翻一番。培育多个百亿级产业集群。",
+      "why": "明确产业政策支持生物制造，可能吸引资金流入相关领域并影响生物医药、新材料定价预期。",
+      "assets": [{"name":"生物医药股","dir":"利多"},{"name":"A股相关板块","dir":"利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "发改委|实施境外投资新规|-",
+      "title": "发改委境外投资管理办法自12月1日起实施",
+      "time": "2026-12-01 00:00",
+      "source": "发改委",
+      "url": "https://www.china-briefing.com/news/china-odi-measures-1-december/",
+      "facts": "新《境外投资管理办法》自12月1日生效，要求所有规模的境外再投资提前10个工作日报备，取消原3亿美元门槛。加强对半导体、AI等领域管控。",
+      "why": "收紧跨境资本和技术流出，可能抑制相关企业海外扩张并影响中美科技博弈预期。",
+      "assets": [{"name":"半导体股","dir":"中性"},{"name":"人民币","dir":"利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "美国|发布在华经营风险警告|-",
+      "title": "美国多部门发布对华经营风险警告",
+      "time": "2026-12-01 10:00",
+      "source": "美国国务院等",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o",
+      "facts": "美国国务院、国土安全部和贸易代表办公室联合发布顾问警告，称中国新法规使在华经营环境显著恶化。",
+      "why": "在特朗普与习近平会晤后不久出现新摩擦，可能影响跨境投资和供应链预期。",
+      "assets": [{"name":"在华美企相关","dir":"利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "商务部|管制腿式机器人出口|-",
+      "title": "中国对部分腿式机器人相关物项实施出口管制",
+      "time": "2026-11-30 20:00",
+      "source": "商务部",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+      "facts": "商务部、海关总署公告对部分腿式机器人及相关物项实施出口管制，自2026年12月29日起正式实施。涉及军民两用属性明显的物项。",
+      "why": "作为对美技术限制的回应，增加科技脱钩风险并影响相关产业链预期。",
+      "assets": [{"name":"机器人相关股","dir":"利空"},{"name":"中美贸易关系","dir":"利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    }
+  ]
+}
