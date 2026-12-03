@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03 23:00",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "policy",
+      "key": "商务部|实施机器人出口管制|2026/12/29",
+      "title": "商务部对部分腿式机器人及相关物项实施出口管制自12月29日起生效",
+      "time": "2026-12-01 12:52",
+      "source": "Global Times",
+      "url": "https://www.globaltimes.cn/page/202611/1375352.shtml?id=12",
+      "facts": "商务部与海关总署联合公告对符合特定技术标准的腿式机器人、一体化关节、相关软件和技术实施出口管制。措施自2026年12月29日起实施。旨在维护国家安全并履行国际义务。",
+      "why": "打破机器人产业无出口管制的预期。增加相关企业海外销售的合规要求。",
+      "assets": [{"name": "机器人板块", "dir": "利空"}, {"name": "科技出口", "dir": "利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "cn",
+      "key": "国务院|加强逆周期调节|-",
+      "title": "李强表示有信心完成全年目标并将根据需要加强逆周期调节",
+      "time": "2026-12-02 19:35",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/asia/china-confident-achieving-2026-economic-targets-premier-says-2026-12-02/",
+      "facts": "李强在会见世行IMFWTO负责人时表示中国将保持宏观政策力度根据需要加强逆周期调节并提高政策效能。对完成全年经济社会目标有信心有能力。",
+      "why": "回应四季度经济数据偏弱的担忧。强化市场对政策支持的预期。",
+      "assets": [{"name": "A股", "dir": "利多"}, {"name": "中国债市", "dir": "利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    }
+  ]
+}
