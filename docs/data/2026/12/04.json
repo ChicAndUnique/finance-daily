@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04 09:07",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "global",
+      "key": "美国|公布ISM服务业PMI|55.8",
+      "title": "美国11月ISM服务业PMI升至55.8高于预期54.5",
+      "time": "2026-12-03 23:00",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-services-sector-activity-rises-november-orders-jump-near-five-year-high-2026-12-03/",
+      "facts": "美国11月ISM非制造业PMI升至55.8，高于10月的54.5和预期的54.5。新订单指数升至61.9，为近五年来最高。就业指数回落至48.9。",
+      "why": "数据强于预期，强化美联储12月加息预期。",
+      "assets": [{"name": "美债", "dir": "利空"}, {"name": "美元", "dir": "利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "global",
+      "key": "美国|公布初请失业金|181000人",
+      "title": "美国初请失业金人数降至181000为1969年以来最低",
+      "time": "2026-12-03 21:30",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/",
+      "facts": "截至11月28日当周，美国初请失业金人数降至181000，低于前一周修订后的191000和预期约195000，为1969年5月以来最低。持续领取人数升至173万。",
+      "why": "低初请强化劳动力市场韧性，支持加息路径。",
+      "assets": [{"name": "美债", "dir": "利空"}, {"name": "美元", "dir": "利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "cn",
+      "key": "央行|开展隔夜逆回购|4510亿元",
+      "title": "央行开展4510亿元隔夜逆回购操作利率维持1.25%",
+      "time": "2026-12-03 09:24",
+      "source": "证券时报",
+      "url": "https://www.stcn.com/article/detail/4364265.html",
+      "facts": "2026年12月3日中国人民银行以固定利率、数量招标方式开展了4510亿元隔夜逆回购操作，全额满足了一级交易商需求，操作利率为1.25%。",
+      "why": "例行流动性操作，净回笼255亿元，显示流动性管理常态化。",
+      "assets": [{"name": "中国债市", "dir": "中性"}, {"name": "流动性", "dir": "中性"}],
+      "confidence": "官方确认",
+      "progress": "进展 · 承接 2026-12-01（原值 10835亿元 → 现值 4510亿元）"
+    },
+    {
+      "cat": "cn",
+      "key": "央行|评估AI影响保持宽松|-",
+      "title": "央行行长潘功胜表示将评估AI影响并保持货币政策支持性",
+      "time": "2026-12-03 10:27",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/chinas-central-bank-assess-ai-impact-keep-policy-supportive-governor-says-2026-12-03/",
+      "facts": "潘功胜在与IMF合办的会议上表示，央行将继续评估人工智能对经济增长、货币政策和金融稳定的影响，同时保持宽松政策立场。将加强金融支持科技创新包括AI企业。",
+      "why": "重申支持性政策，同时关注AI对通胀和稳定的潜在影响。",
+      "assets": [{"name": "A股", "dir": "利多"}, {"name": "科技板块", "dir": "利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    }
+  ]
+}
