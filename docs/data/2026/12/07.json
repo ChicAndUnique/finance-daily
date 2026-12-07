@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07 09:07",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "policy",
+      "key": "美国|调查AI服务器转运|-",
+      "title": "台湾经济部表示正与美国合作调查AI服务器经第三国转运至中国事件",
+      "time": "2026-12-07 07:25",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
+      "facts": "台湾经济部晚间声明，正与美国当局合作调查高端AI服务器经第三国转运至中国大陆的可能非法行为。多起案件已进入司法调查程序。经济部正研究扩大出口管制措施并与产业沟通。",
+      "why": "突出美台在高端AI硬件出口管制执行上的协同加强，可能影响Nvidia等供应链与中国AI算力获取。",
+      "assets": [{"name": "NVDA", "dir": "利空"}, {"name": "中国AI相关股票", "dir": "利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    }
+  ]
+}
