@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09 09:30",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "scoop",
+      "key": "中国|批准镓对美出口|不足1吨",
+      "title": "中国批准自2023年以来首批对美镓出口，数量不足1吨",
+      "time": "2026-12-08 15:54",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/",
+      "facts": "三名消息人士称，中国当局批准对美镓出口，为2023年实施出口管制以来首次。两名消息人士称数量不足1吨，批准时间约在上月特朗普与习近平深圳会晤前后。尚不清楚是否有更多批次获批。",
+      "why": "打破了自2023年6月以来无镓金属对美出口的纪录，尽管2025年11月暂停了禁令。",
+      "assets": [{"name": "半导体相关股票", "dir": "利多"}, {"name": "稀土相关", "dir": "中性"}],
+      "confidence": "通讯社独家",
+      "progress": null
+    },
+    {
+      "cat": "global",
+      "key": "美国|上修Q3生产率|4.9%",
+      "title": "美国三季度非农生产率上修至年化4.9%，超预期",
+      "time": "2026-12-08 21:50",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
+      "facts": "BLS将三季度非农生产率从3.6%上修至4.9%年化，高于预期的4.5%。单位劳动成本下降2.0%。",
+      "why": "上修幅度显著，强化了生产率提升可能缓解通胀压力的预期，影响美联储政策路径。",
+      "assets": [{"name": "美债", "dir": "利多"}, {"name": "美元", "dir": "中性"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "cn",
+      "key": "中国|贸易顺差创新高|1.16万亿美元",
+      "title": "中国前11个月贸易顺差达1.16万亿美元创纪录",
+      "time": "2026-12-08 10:00",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/",
+      "facts": "海关数据显示，前11个月贸易顺差1.16万亿美元。11月出口同比增30.2%，进口增41.8%。",
+      "why": "顺差规模超预期，强化外需强劲信号，同时增加贸易摩擦风险。",
+      "assets": [{"name": "人民币", "dir": "利多"}, {"name": "出口相关股票", "dir": "利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    }
+  ]
+}
