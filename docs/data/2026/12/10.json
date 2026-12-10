@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 09:15",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "global",
+      "key": "美联储|加息|25bp",
+      "title": "美联储将联邦基金利率目标区间上调 25 个基点至 4.00%-4.25%",
+      "time": "2026-12-10 03:00",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+      "facts": "美联储联邦公开市场委员会以 12-0 票一致决定将联邦基金利率目标区间上调 25 个基点至 4% 至 4.25%。委员会称经济强劲扩张，通胀仍高，此举支持通胀及时回到 2% 目标。新的经济预测显示 2027 年至少再加息 50 个基点，其中 8 位官员预计第三次加息。",
+      "why": "此前市场预期本次加息，但点阵图显示 2027 年进一步加息的路径较 9 月预测更鹰派，打破了部分对暂停加息或降息的预期。",
+      "assets": [{"name": "美债", "dir": "利空"}, {"name": "美元", "dir": "利多"}, {"name": "美股", "dir": "利空"}, {"name": "黄金", "dir": "利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "美国|加强芯片出口管制|18个月",
+      "title": "美国国会将三项芯片出口管制法案纳入 2027 财年国防授权法案草案",
+      "time": "2026-12-09 08:00",
+      "source": "Politico",
+      "url": "https://www.politico.com/live-updates/2026/12/08/congress/defense-bill-cracks-down-ai-chip-sales-china-01200333",
+      "facts": "众议院和参议院领导层将 AI Overwatch Act、MATCH Act 和 Chip Security Act 纳入 2027 财年国防授权法案草案。该草案要求拒绝向中国等关注国家出口最强大 AI 芯片，性能门槛至少 18 个月内不可调整，并要求对设备维修实施许可管制。",
+      "why": "此前出口管制主要通过行政令实施，法案纳入必须通过的国防授权法案将管制法律化，提高对半导体设备和先进芯片对华出口的约束预期。",
+      "assets": [{"name": "半导体设备股", "dir": "利空"}, {"name": "AI 芯片股", "dir": "利空"}, {"name": "中国科技股", "dir": "中性"}],
+      "confidence": "官方确认",
+      "progress": null
+    }
+  ]
+}
