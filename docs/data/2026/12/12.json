@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12 09:30",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "global",
+      "key": "原油|价格下跌|6%",
+      "title": "布伦特原油因美国众议院投票限制对伊朗军事行动及以色列总理更替下跌超6%",
+      "time": "2026-12-11 10:10",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+      "facts": "美国众议院以ℳ对₈资票通过决议，要求停止对伊朗军事行动除非国会授权。以色列议会投票使加迪·艾森科特取代内塔尼亚胡任总理。布伦特原油期货下跌超6%至约84.5美元/桶。",
+      "why": "地缘风险溢价因潜在冲突缓和而下降，此前油价受伊朗冲突支撑。",
+      "assets": [{"name": "布伦特原油", "dir": "利空"}, {"name": "美股", "dir": "利多"}],
+      "confidence": "通讯社",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "美国|启动电池进口232调查|-",
+      "title": "美国商务部启动对进口电池及储能系统的232国家安全调查",
+      "time": "2026-12-11",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
+      "facts": "调查覆盖电池、高能储能系统及相关组件，包括用于电网、电动车和国防的。可能为更高关税提供依据。中国主导全球电池生产。",
+      "why": "扩大对华及亚洲供应链的关税压力范围，影响新能源和AI相关储能。",
+      "assets": [{"name": "中国电池股", "dir": "利空"}],
+      "confidence": "通讯社",
+      "progress": null
+    },
+    {
+      "cat": "cn",
+      "key": "央行|强调综合运用降准降息|-",
+      "title": "央行党委会议强调实施适度宽松货币政策并综合运用降准降息工具",
+      "time": "2026-12-11 19:53",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34677583",
+      "facts": "12月11日潘功胜主持党委会议，传达中央经济工作会议精神。会议提出综合运用降准降息等多种工具保持流动性充裕，支持中央汇金发挥类平准基金功能，维护股市债市稳定。",
+      "why": "在中央经济工作会议后进一步明确2027年政策取向，延续宽松信号。",
+      "assets": [{"name": "A股", "dir": "利多"}, {"name": "人民币债券", "dir": "利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "global",
+      "key": "美联储|官员称通胀或需更激进应对|-",
+      "title": "芝加哥联储主席Goolsbee称若通胀恶化或需更积极加息",
+      "time": "2026-12-11",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-may-need-get-more-aggressive-if-inflation-worsens-goolsbee-says-2026-12-11/",
+      "facts": "Goolsbee表示服务价格上涨令人不安，通胀可能因需求过强而恶化，或需更激进应对。Barkin倾向于缓慢稳定方式。Waller支持本周加息因点阵图鹰派信号。",
+      "why": "在美联储刚加息25bp并上调2027年路径后，官员继续强化通胀担忧，支持进一步紧缩预期。",
+      "assets": [{"name": "美债", "dir": "利空"}, {"name": "美元", "dir": "利多"}],
+      "confidence": "通讯社",
+      "progress": null
+    }
+  ]
+}
