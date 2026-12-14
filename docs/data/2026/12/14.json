@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14 09:08",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "cn",
+      "key": "央行|支持汇金稳市|-",
+      "title": "央行党委会议支持中央汇金发挥准稳定基金作用并重申综合使用降准降息",
+      "time": "2026-12-12 20:47",
+      "source": "CGTN",
+      "url": "https://news.cgtn.com/news/2026-12-12/China-strengthens-capital-market-stabilization-framework-1SOqnRCIcvK/p.html",
+      "facts": "央行党委会议命有效使用支持资本市场的两项货币政策工具。支持中央汇金发挥准稳定基金作用。重申实施适度宽松货币政策并综合使用降准降息维持流动性充裕。",
+      "why": "进一步明确资本市场稳定机制并确认缓解工具仍在选项内。强化对稳市的制度安排。",
+      "assets": [{"name": "A股", "dir": "利多"}, {"name": "人民币资产", "dir": "中性"}],
+      "confidence": "官方确认",
+      "progress": "进展 · 承接 2026-12-08（原值 - → 现值 -）"
+    },
+    {
+      "cat": "policy",
+      "key": "美国|实施量子半导体出口管制|-",
+      "title": "美国BIS发布规则对量子计算相关制冷系统和半导体技术实施全球出口许可要求",
+      "time": "2026-12-11 08:00",
+      "source": "KPMG",
+      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html",
+      "facts": "BIS新增ECCN管制大型氨制冷系统、Cryo-ECAD软件、超稳定谐振腔和BSPD技术。对全球出口再出口需事前许可并按个案审查。规则预计12月15日生效。",
+      "why": "扩大出口管制范围至量子相关先进制造技术。增加相关供应链合规成本与不确定性。",
+      "assets": [{"name": "半导体股票", "dir": "利空"}, {"name": "美元", "dir": "中性"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "scoop",
+      "key": "中国|警示AI投资风险|-",
+      "title": "彭博独家报道中国领导层对AI投资泡沫风险发出警告关注美国支出逆转可能冲击出口",
+      "time": "2026-12-13 13:00",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "facts": "彭博报道称中国领导层近期对AI投资过热发出警告。关注美国AI支出可能大幅逆转并影响中国出口与金融市场。消息未经官方证实。",
+      "why": "显示对外部AI投资周期风险的警惕与以往高调不同。可能影响相关产业链期望。",
+      "assets": [{"name": "中国科技股", "dir": "利空"}, {"name": "纳指", "dir": "中性"}],
+      "confidence": "通讯社独家",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "美国|坚持芯片出口管制|-",
+      "title": "美国贸易代表格雷尔表示不会因中国报复威胁而放松芯片出口管制",
+      "time": "2026-12-13 19:50",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says",
+      "facts": "贸易代表贾米森·格雷尔表示美国不会因中国对更严芯片管制的报复威胁而放松国家安全相关限制。涉及新的许可要求和国会提案。",
+      "why": "确认芯片出口管制政策继续收紧而非缓解。影响相关贸易与供应链预期。",
+      "assets": [{"name": "半导体股票", "dir": "利空"}, {"name": "中国科技股", "dir": "利空"}],
+      "confidence": "通讯社独家",
+      "progress": null
+    }
+  ]
+}
