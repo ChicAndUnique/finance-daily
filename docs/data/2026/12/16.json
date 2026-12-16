@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16 09:06",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "cn",
+      "key": "中国|公布11月工业增加值|4.6%",
+      "title": "11月规模以上工业增加值同比增长4.6%，低于预期",
+      "time": "2026-12-15 10:00",
+      "source": "国家统计局",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html",
+      "facts": "11月规模以上工业增加值同比增长4.6%，前值4.8%。社会消费品零售总额同比增长0.5%。1-11月固定资产投资同比下降8.9%。",
+      "why": "数据低于市场预期，强化国内需求疲弱，增加政策宽松预期。",
+      "assets": [{"name": "A股", "dir": "利空"}, {"name": "人民币", "dir": "利空"}, {"name": "国债", "dir": "利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "美国|表态延长贸易休战|-",
+      "title": "美国贸易代表格雷尔表示中美贸易休战可能在1月10日前延长",
+      "time": "2026-12-15 22:00",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/us-trade-chief-eyes-short-term-china-truce-extension-ahead-trump-xi-dinner-2026-12-15/",
+      "facts": "格雷尔称若轨迹继续，没有理由不延长。美国已获得额外稀土元素，中国购买农产品。他偏好较短延期以确保执行。",
+      "why": "降低关税和出口管制升级风险，稳定中美经贸关系预期。",
+      "assets": [{"name": "A股", "dir": "利多"}, {"name": "人民币", "dir": "利多"}, {"name": "美股", "dir": "利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    }
+  ]
+}
