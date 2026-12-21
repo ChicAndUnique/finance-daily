@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21 09:15",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "cn",
+      "key": "央行|维持1年期LPR|3.0%",
+      "title": "全国银行间同业拆借中心公布12月LPR 1年期维持3.0% 5年期以上维持3.5%",
+      "time": "2026-12-21 09:00",
+      "source": "全国银行间同业拆借中心",
+      "url": "https://www.zybank.com.cn/zybank/index/cygj57/llcx83/dkllcx4/index.html",
+      "facts": "1年期LPR为3.00%，5年期以上LPR为3.50%，与11月持平。已连续19个月保持不变。",
+      "why": "符合市场一致预期，确认在海外主要央行加息背景下国内维持政策定力，未进一步降息。",
+      "assets": [{"name": "中国国债", "dir": "中性"}, {"name": "人民币汇率", "dir": "中性"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "美国|通过AI芯片出口管制法案|-",
+      "title": "美国参议院一致通过包含AI Overwatch等条款的出口管制立法包 限制先进AI芯片对华出口",
+      "time": "2026-12-21 03:00",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "facts": "参议院通过立法，要求对先进AI芯片出口进行国会监督，强制芯片位置追踪，并要求盟友限制对华芯片制造设备出口。众议院预计周一审议。",
+      "why": "在英伟达芯片转运争议后，立法强化管制，可能进一步限制中国获取先进算力，影响半导体供应链预期。",
+      "assets": [{"name": "英伟达股票", "dir": "利空"}, {"name": "中国AI相关股票", "dir": "利空"}, {"name": "ASML股票", "dir": "利空"}],
+      "confidence": "通讯社独家",
+      "progress": null
+    }
+  ]
+}
