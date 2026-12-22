@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 09:30",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "policy",
+      "key": "中国|反对芯片管制|-",
+      "title": "外交部称将采取坚决措施回应美AI芯片出口管制法案",
+      "time": "2026-12-21 15:30",
+      "source": "中国外交部",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34753053",
+      "facts": "12月21日外交部发言人郭嘉昆表示，中方坚决反对美方泛化国家安全、滥用出口管制。中方将采取坚决措施，维护主权安全发展利益，保护中国企业正当权益。",
+      "why": "此前市场关注法案通过后中方是否明确报复意图。此表态确认将采取反制，提升贸易摩擦预期。",
+      "assets": [{"name": "中概股", "dir": "利空"}, {"name": "稀土相关资产", "dir": "利多"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "美国|限制中资云访问|-",
+      "title": "美国商务部准备规则禁止中国企业远程访问美国数据中心AI算力",
+      "time": "2026-12-22 09:00",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access",
+      "facts": "商务部长Lutnick表示部门正在最终确定规则，防止中国企业远程访问美国数据中心的AI计算能力。该规则强化11月已有限制。",
+      "why": "此前限制主要针对出口和海外数据中心，此举将进一步切断通过美国云服务的访问路径。",
+      "assets": [{"name": "中国AI企业", "dir": "利空"}, {"name": "美国云服务商", "dir": "利空"}],
+      "confidence": "付费墙",
+      "progress": null
+    }
+  ]
+}
