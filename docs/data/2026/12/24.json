@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24 09:07",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "policy",
+      "key": "美国|延长贸易休战|6个月",
+      "title": "美国与中国同意将Busan贸易协议延长6个月至2027年7月10日",
+      "time": "2026-12-23 21:00",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "facts": "美国财长贝森特与贸易代表格里尔联合宣布，将原定2027年1月10日到期的Busan贸易协议延长至2027年7月10日。该协议限制关税并维持中国关键矿产供应。中国大使馆尚未确认。",
+      "why": "避免关税重新升级，给双方更多谈判时间，尽管芯片法案带来新摩擦。",
+      "assets": [{"name": "美股", "dir": "利多"}, {"name": "稀土相关股票", "dir": "利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "scoop",
+      "key": "中国|考虑稀土出口禁令|-",
+      "title": "路透社援引消息人士称中国考虑扩大稀土出口限制包括可能全面禁令以回应美国芯片法案",
+      "time": "2026-12-23 16:40",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+      "facts": "两名知情人士表示，中国正在考虑更广泛的稀土出口限制，包括可能的全面禁令，并可能扩展到含中国稀土的外国制造芯片设备。此为对美国国会通过的AI芯片出口管制法案的回应。",
+      "why": "打破贸易休战下稀土供应稳定的预期，可能引发供应链中断。",
+      "assets": [{"name": "稀土股票", "dir": "利多"}, {"name": "半导体", "dir": "利空"}],
+      "confidence": "未经官方证实",
+      "progress": null
+    },
+    {
+      "cat": "global",
+      "key": "美国|公布11月核心PCE|3.4%",
+      "title": "美国11月核心PCE同比升至3.4%高于预期",
+      "time": "2026-12-23 21:30",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "facts": "美国商务部经济分析局公布，11月PCE价格指数同比3.8%，核心PCE同比3.4%，月环比核心0.2%。核心同比高于市场预期的3.3%，为2023年11月以来最高。",
+      "why": "强化美联储进一步加息的预期，市场对1月加息概率上升。",
+      "assets": [{"name": "美债", "dir": "利空"}, {"name": "美元", "dir": "利多"}, {"name": "黄金", "dir": "利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    }
+  ]
+}
