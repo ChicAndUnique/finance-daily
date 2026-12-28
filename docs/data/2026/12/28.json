@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28 09:09",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "policy",
+      "key": "美国|允许芯片法案生效|-",
+      "title": "特朗普表示将允许出口管制现代化法案在不签署的情况下成为法律",
+      "time": "2026-12-27 12:00",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "facts": "特朗普周日表示不会签署《2026年出口管制现代化法案》，但将允许其在无签名情况下生效。该法案旨在加强先进芯片和芯片制造设备对华出口管制。",
+      "why": "此前特朗普曾表示将签署该法案，此举改变了市场对立即签署的预期，但仍使法案生效。",
+      "assets": [{"name": "半导体股", "dir": "利空"}, {"name": "中概科技股", "dir": "利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "policy",
+      "key": "商务部|完成贸易壁垒调查|-",
+      "title": "商务部完成两项对美贸易壁垒调查并已形成最终结论",
+      "time": "2026-12-27 18:00",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+      "facts": "商务部周日表示已完成两项针对美国贸易壁垒的调查，涵盖全球供应链和绿色产品贸易，已依法形成最终结论，将适时公布。调查于3月27日启动，9月27日延长至12月27日。",
+      "why": "在中美贸易休战延长后，此举保留了中方后续反制的可能性，影响关税和出口管制预期。",
+      "assets": [{"name": "人民币", "dir": "中性"}, {"name": "A股出口相关", "dir": "利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    },
+    {
+      "cat": "global",
+      "key": "BOJ|发布会议意见摘要|-",
+      "title": "日本央行发布12月17-18日货币政策会议意见摘要",
+      "time": "2026-12-28 08:50",
+      "source": "Bank of Japan",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "facts": "摘要显示多数委员认为应在本次会议上上调政策利率25个基点，因经济与价格大体符合基线情景，基础通胀约2%，金融条件仍宽松。部分委员主张继续上调利率调整宽松程度，两名委员主张维持利率。",
+      "why": "确认了12月加息的内部共识，并暗示未来可能继续调整宽松，强化了政策正常化路径。",
+      "assets": [{"name": "日元", "dir": "利多"}, {"name": "日本国债", "dir": "利空"}],
+      "confidence": "官方确认",
+      "progress": null
+    }
+  ]
+}
