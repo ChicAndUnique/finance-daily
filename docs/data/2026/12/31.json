@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 09:10",
+  "revision": 1,
+  "items": [
+    {
+      "cat": "global",
+      "key": "美联储|提示2027进一步加息|-",
+      "title": "美联储12月会议纪要显示几乎全部官员认为2027年需进一步加息",
+      "time": "2026-12-30 19:00",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+      "facts": "12月8-9日会议纪要显示，几乎全部参与者认为在其基线预期下2027年进一步上调联邦基金利率目标区间可能是合适的。部分官员表示若通胀未显示令人信服的向下进展，可考虑大于25个基点的加息幅度。纪要指出通胀降温进展已停滞，货币政策尚未充分抑制需求。",
+      "why": "加强了市场对美联储2027年继续加息的定价预期。打破了部分投资者对加息周期可能提前结束的判断。",
+      "assets": [{"name": "美国10年期国债收益率", "dir": "利空"}, {"name": "美股", "dir": "利空"}, {"name": "黄金", "dir": "利空"}, {"name": "美元指数", "dir": "利多"}],
+      "confidence": "通讯社独家",
+      "progress": "进展 · 承接 2026-11-18（原值 需数次加息 → 现值 几乎全部认为2027需进一步加息）"
+    },
+    {
+      "cat": "policy",
+      "key": "美国|芯片法案将自动生效|-",
+      "title": "美国《出口管制现代化法案》将于1月1日在未经总统签署情况下自动生效",
+      "time": "2026-12-30 17:40",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+      "facts": "该法案已由参众两院全票通过并送交总统。总统表示不签署也不否决，法案将于2027年1月1日左右自动成为法律。法案禁止向中国等关注国家出口最先进AI芯片，并提高违反罚款上限。",
+      "why": "将先进AI芯片出口管制升级为法律层面，限制行政部门自行放宽。进一步收紧中国获取高端芯片的途径。",
+      "assets": [{"name": "半导体股票", "dir": "利空"}, {"name": "中国科技股", "dir": "利空"}, {"name": "美元/人民币", "dir": "中性"}],
+      "confidence": "官方确认",
+      "progress": "进展 · 承接 2026-12-28（原值 允许生效 → 现值 将于1月1日自动生效）"
+    },
+    {
+      "cat": "scoop",
+      "key": "中国|准备温和反制芯片法案|-",
+      "title": "彭博报道中国政府研究人员与顾问称中方可能先采取温和反制措施",
+      "time": "2026-12-30 20:00",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs",
+      "facts": "据中国政府研究人员与顾问称，当美国芯片管制措施生效后，中方可能先采取小幅度反制步骤，并保留更大规模反制手段。法案分阶段实施及执行力度存疑为此提供了空间。",
+      "why": "提示中方反制可能不会立即升级为全面对抗。影响市场对贸易休战稳定性的预期。",
+      "assets": [{"name": "羍元/人民币", "dir": "中性"}, {"name": "半导体股票", "dir": "利空"}, {"name": "原油", "dir": "中性"}],
+      "confidence": "未经官方证实",
+      "progress": null
+    }
+  ]
+}
